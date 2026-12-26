@@ -578,7 +578,7 @@ window.TIDYNA_AR = [
   "nombre": "Espejo autoadhesivo flexible, 30 x 40 cm",
   "rubro": "Hogar",
   "frase": "Espejo blando que se pega a la pared o al placard",
-  "texto": "Espejo rectangular flexible, de bordes redondeados, del tipo blando que no es frágil. Atrás trae tiras adhesivas. Primero lo presentás para ver dónde va, limpiás y secás la superficie, sacás las protecciones del adhesivo y lo apretás suave donde pega. Viene un espejo de 30 x 40 cm.",
+  "texto": "Espejo rectangular flexible, de bordes redondeados, del tipo blando que no es frágil. Atrás trae tiras adhesivas. Primero lo presentás para ver dónde va, limpiás y secás la superficie, sacás las protecciones del adhesivo y lo apretás suave contra la pared, sobre las tiras, para que pegue. Viene un espejo de 30 x 40 cm.",
   "ojo": "Pega sobre superficies lisas, limpias y secas, y cuánto agarra depende del material y del estado de la pared. Limpialo con un paño suave, sin doblarlo ni rayarlo.",
   "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
   "fotos": [
@@ -633,7 +633,7 @@ window.TIDYNA_AR = [
   "nombre": "Pelotita recargable para gatos",
   "rubro": "Mascotas",
   "frase": "Rueda sola para que el gato la persiga",
-  "texto": "Pelotita para gatos que se mueve sola. Se prende y se apaga con un toque en el botón de arriba, y a los 10 minutos se apaga sola. Se carga por USB-C: la luz azul que parpadea avisa que está cargando, la verde fija que ya terminó y la roja que parpadea que queda poca batería. Cargala antes del primer uso.",
+  "texto": "Pelotita para gatos que se mueve sola. Se prende y se apaga con un toque en el botón de arriba, y a los 10 minutos se apaga sola. Se carga por USB-C: la luz azul que parpadea avisa que está cargando, la verde fija que ya terminó y la roja que parpadea avisa que queda poca batería. Cargala antes del primer uso.",
   "ojo": "Viene en color rosa, como en las fotos. Usala con el gato a la vista, lejos del agua, y sacásela si se rompe o se daña.",
   "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
   "fotos": [
@@ -701,7 +701,7 @@ window.TIDYNA_AR = [
   "id": "ud2173",
   "nombre": "Lámpara LED imantada recargable",
   "rubro": "Hogar",
-  "frase": "Luz de 30 cm para abajo de la alacena o el placard",
+  "frase": "Luz de 30 cm para poner debajo de la alacena o en el placard",
   "texto": "Lámpara LED blanca de 30 cm, recargable por USB. Pegás uno de los discos metálicos adhesivos donde la quieras y la lámpara queda agarrada con imán, así la ponés y la sacás cuando quieras. Con un toque se prende y cambia entre tres tonos de luz; dejando apretado regulás el brillo. Trae el cable USB y dos discos.",
   "ojo": "Se prende y se apaga a mano, tocándola. Trae el cable USB, no el cargador de pared.",
   "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
