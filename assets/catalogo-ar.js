@@ -16,7 +16,7 @@ window.TIDYNA_AR = [
   "nombre": "Bolsas para lavar zapatillas",
   "rubro": "Zapatillas",
   "frase": "Van al lavarropas sin golpear",
-  "texto": "Bolsas para lavar las zapatillas en el lavarropas. Van adentro con el cierre puesto y no golpean contra el tambor.",
+  "texto": "Bolsas para lavar las zapatillas en el lavarropas. Van adentro con el cierre puesto y no golpean contra el tambor. Vienen dos bolsas.",
   "ojo": "Sirven para lona, malla o tejido. Cuero y gamuza no. Después se secan al aire, al secarropas no.",
   "fotos": [
    "assets/fotos/shoe-1.jpg",
@@ -168,7 +168,7 @@ window.TIDYNA_AR = [
   "rubro": "Celular",
   "frase": "Para grabar con el celu, sin cable",
   "texto": "Dos micrófonos de solapa inalámbricos. Se enganchan en la remera y mandan la voz a un receptor que va enchufado al puerto de carga del celu. Sirven para entrevistas, tutoriales o grabar caminando.",
-  "ojo": "Hay que elegir la ficha: USB-C o Lightning. No son intercambiables. Algunas fundas tapan el enchufe.",
+  "ojo": "Viene con ficha USB-C. No sirve para iPhone con puerto Lightning. Algunas fundas tapan el enchufe.",
   "fotos": [
    "assets/fotos/mic-1.jpg",
    "assets/fotos/mic-2.jpg"
@@ -184,6 +184,203 @@ window.TIDYNA_AR = [
   "fotos": [
    "assets/fotos/savebook-1.jpg",
    "assets/fotos/savebook-2.jpg"
+  ]
+ },
+ {
+  "id": "regholder",
+  "nombre": "Porta documentos del auto",
+  "rubro": "Auto",
+  "frase": "Los papeles del auto, todos juntos",
+  "texto": "Funda larga de cuero sintético para llevar juntos los papeles y las tarjetas del auto. Cuando te los piden, sacás una cosa sola de la guantera.",
+  "ojo": "Va en negro. En la tapa tiene grabado un auto y la leyenda en inglés Registration & Insurance. No es cuero natural.",
+  "fotos": [
+   "assets/fotos/regholder-ar-1.jpg"
+  ]
+ },
+ {
+  "id": "tape",
+  "nombre": "Cinta doble faz transparente",
+  "rubro": "Hogar",
+  "frase": "Pegás cosas livianas sin agujerear",
+  "texto": "Cinta de gel transparente que pega de los dos lados. Cortás un pedazo, apretás y colgás un gancho, una zapatilla de enchufes o el soporte del control. El rollo mide 3 cm de ancho y 5 metros de largo.",
+  "ojo": "Es para cosas livianas sobre superficies lisas. No la uses para espejos, estantes ni nada que quede sobre una cama o una cuna. Al sacarla puede arrancar pintura o empapelado: probá antes en un lugar que no se vea.",
+  "fotos": [
+   "assets/fotos/tape-1.jpg",
+   "assets/fotos/tape-2.jpg"
+  ]
+ },
+ {
+  "id": "worklight",
+  "nombre": "Luz de trabajo con imán",
+  "rubro": "Herramientas",
+  "frase": "Alumbra donde estás trabajando y te deja las manos libres",
+  "texto": "Luz recargable que se despliega, gira y se pega al metal con el imán de la base. También trae un gancho para colgarla cuando no hay nada de chapa cerca. Se carga por USB-C y viene con el cable.",
+  "ojo": "El imán agarra en hierro y chapa, no en aluminio ni plástico. No trae cargador de pared, solo el cable. Cerrada mide unos 14 cm.",
+  "fotos": [
+   "assets/fotos/worklight-1.jpg"
+  ]
+ },
+ {
+  "id": "fusekit",
+  "nombre": "Kit de fusibles para auto, 180 piezas",
+  "rubro": "Auto",
+  "frase": "Los fusibles más comunes, ya en la guantera",
+  "texto": "180 fusibles de pala en tres tamaños (micro, mini y estándar), de 2 a 40 amperes, ordenados en una caja con tapa. Trae una pincita para sacarlos sin hacer fuerza con los dedos.",
+  "ojo": "Cambiá siempre por un fusible del mismo amperaje. Si el nuevo se vuelve a quemar, hay que revisar el circuito. Fijate en el manual qué tamaño usa tu auto.",
+  "fotos": [
+   "assets/fotos/fusekit-1.jpg",
+   "assets/fotos/fusekit-2.jpg"
+  ]
+ },
+ {
+  "id": "fmtx",
+  "nombre": "Transmisor Bluetooth para el auto",
+  "rubro": "Auto",
+  "frase": "Bluetooth para el estéreo que no lo tiene",
+  "texto": "Se enchufa en la toma de 12 V, la del encendedor. Se conecta al celular por Bluetooth y pasa la música por una frecuencia de FM libre. También carga: tiene dos puertos USB y uno USB-C. En la pantalla ves la frecuencia y el voltaje de la batería del auto.",
+  "ojo": "El sonido depende de encontrar una frecuencia libre: en ciudades grandes puede que tengas que cambiarla cada tanto. Dejalo configurado antes de salir.",
+  "fotos": [
+   "assets/fotos/fmtx-1.jpg",
+   "assets/fotos/fmtx-2.jpg"
+  ]
+ },
+ {
+  "id": "toiletbolts",
+  "nombre": "Tornillos para tapa de inodoro",
+  "rubro": "Hogar",
+  "frase": "Para la tapa que se corre para los costados",
+  "texto": "Dos tornillos con taco expansor que se ajustan desde arriba, sin meter la mano por debajo del inodoro. Los tornillos son de acero inoxidable.",
+  "ojo": "Son para tapas que se fijan desde arriba. Si la tuya lleva tuerca por debajo, necesitás otro modelo. Compará las fotos con los tornillos que tenés antes de pedir. La tapa no viene incluida.",
+  "fotos": [
+   "assets/fotos/toiletbolts-1.jpg",
+   "assets/fotos/toiletbolts-2.jpg"
+  ]
+ },
+ {
+  "id": "squeegee",
+  "nombre": "Escoba secadora de silicona",
+  "rubro": "Limpieza",
+  "frase": "Empuja el agua, los pelos y las migas de una pasada",
+  "texto": "Secador de piso con hoja ancha de silicona y mango largo. Saca el agua de cerámicos y vidrios y junta el pelo y el polvo que la escoba común deja. Se enjuaga abajo de la canilla y viene con un gancho adhesivo para colgarlo.",
+  "ojo": "Va en blanco. Sirve en pisos lisos: cerámico, porcelanato, vinílico, vidrio. En alfombra no funciona. Empuja el agua pero no la absorbe.",
+  "fotos": [
+   "assets/fotos/squeegee-ar-1.jpg",
+   "assets/fotos/squeegee-ar-2.jpg"
+  ]
+ },
+ {
+  "id": "screwset",
+  "nombre": "Destornilladores de precisión, 115 en 1",
+  "rubro": "Herramientas",
+  "frase": "Las puntas chiquitas que no tenés en la caja de herramientas",
+  "texto": "Un mango, un alargue y una bandeja completa de puntas chicas para celulares, notebooks, anteojos y joysticks. También trae púas, espátulas y una ventosa para abrir equipos. Todo en un estuche con tapa.",
+  "ojo": "Es para tornillos chicos, no reemplaza a los destornilladores comunes. Abrir un equipo puede hacerle perder la garantía. El estuche va en negro.",
+  "fotos": [
+   "assets/fotos/screwset-ar-1.jpg"
+  ]
+ },
+ {
+  "id": "pickup",
+  "nombre": "Imán telescópico con luz",
+  "rubro": "Herramientas",
+  "frase": "Para el tornillo que se cayó donde no entra la mano",
+  "texto": "Un imán del tamaño de una lapicera en la punta de una varilla que se estira, con una lucecita. Llega atrás del motor, abajo de la mesa de trabajo o adentro de una rejilla. Cerrado mide 19 cm.",
+  "ojo": "Levanta hierro y acero: tornillos, tuercas, llaves. No levanta aluminio, bronce ni la mayoría del acero inoxidable. Es para piezas chicas.",
+  "fotos": [
+   "assets/fotos/pickup-1.jpg",
+   "assets/fotos/pickup-2.jpg"
+  ]
+ },
+ {
+  "id": "cathide",
+  "nombre": "Juguete escondite para gatos",
+  "rubro": "Mascotas",
+  "frase": "Una pluma que asoma abajo de la manta",
+  "texto": "Manta de tela con un motor en el centro que saca y esconde una pluma por distintos lados. Se carga por USB-C y viene con estampado de peces.",
+  "ojo": "Quedate cerca mientras juega: las plumas y las piezas chicas se pueden arrancar a mordiscones. No todos los gatos se enganchan con los juguetes a motor.",
+  "fotos": [
+   "assets/fotos/cathide-1.jpg",
+   "assets/fotos/cathide-2.jpg"
+  ]
+ },
+ {
+  "id": "bitset",
+  "nombre": "Puntas Phillips PH2 con imán, pack de 5",
+  "rubro": "Herramientas",
+  "frase": "Puntas que agarran el tornillo y no lo sueltan",
+  "texto": "Cinco puntas Phillips número 2 de 50 mm, con la punta imantada para que el tornillo no se caiga. Tienen encastre hexagonal de un cuarto de pulgada, el de casi todos los atornilladores y taladros.",
+  "ojo": "Son solo Phillips número 2: no trae planas ni otras medidas.",
+  "fotos": [
+   "assets/fotos/bitset-ar-1.jpg",
+   "assets/fotos/bitset-ar-2.jpg"
+  ]
+ },
+ {
+  "id": "umbrella",
+  "nombre": "Paraguas automático con argolla",
+  "rubro": "Hogar",
+  "frase": "Se abre con un botón y se cuelga del mango",
+  "texto": "Paraguas plegable que se abre y se cierra apretando un botón. El mango es una argolla con traba: lo colgás de la mochila, de un gancho o del cochecito. Va en negro.",
+  "ojo": "Es un paraguas plegable: aguanta lluvia y viento normal, no una tormenta. Abrilo apuntando lejos de la cara, el resorte es fuerte.",
+  "fotos": [
+   "assets/fotos/umbrella-1.jpg"
+  ]
+ },
+ {
+  "id": "keylight",
+  "nombre": "Linterna de bolsillo recargable",
+  "rubro": "Herramientas",
+  "frase": "Una luz chata que vive en el bolsillo",
+  "texto": "Linterna finita con un panel de luz al costado para trabajar de cerca y otra luz al frente. Se carga por USB. Mide unos 11 cm de largo y menos de 3 de ancho.",
+  "ojo": "Es una luz chica para trabajos de cerca, no reemplaza a una linterna grande. No trae cargador de pared.",
+  "fotos": [
+   "assets/fotos/keylight-1.jpg"
+  ]
+ },
+ {
+  "id": "earphones",
+  "nombre": "Auriculares con cable USB-C",
+  "rubro": "Celular",
+  "frase": "Para el celular que ya no tiene la ficha redonda",
+  "texto": "Auriculares con cable que se enchufan directo al puerto USB-C. No hay nada que cargar ni que vincular. Van en negro.",
+  "ojo": "Son para equipos con puerto USB-C. No entran en la ficha de 3,5 mm ni en el puerto Lightning. Algunos celulares viejos con USB-C no sacan audio por ese puerto: fijate el tuyo.",
+  "fotos": [
+   "assets/fotos/earphones-ar-1.jpg"
+  ]
+ },
+ {
+  "id": "utensils",
+  "nombre": "Juego de 6 utensilios de bambú",
+  "rubro": "Cocina",
+  "frase": "Seis utensilios que no rayan las ollas",
+  "texto": "Dos espátulas, tres cucharas y una cuchara con dientes, todo de bambú. Sirven en sartenes de teflón y de hierro sin rayarlas. Tienen un agujerito en el mango para colgarlos.",
+  "ojo": "Se lavan a mano: no los dejes en remojo ni los pongas en el lavavajillas. El bambú es natural, el color y la veta cambian de una pieza a otra. No trae el porta utensilios.",
+  "fotos": [
+   "assets/fotos/utensils-1.jpg",
+   "assets/fotos/utensils-2.jpg"
+  ]
+ },
+ {
+  "id": "jaropener",
+  "nombre": "Abridor de frascos 4 en 1",
+  "rubro": "Cocina",
+  "frase": "Para la tapa que no afloja",
+  "texto": "Cuatro aros con goma en un solo mango. Elegís el aro que calza en la tapa, apretás y girás. Sirve desde la tapita de una botella hasta un frasco ancho. Mide unos 22 cm.",
+  "ojo": "Te da más agarre, pero si la tapa está muy clavada al vacío igual puede pedir un golpecito o agua caliente. Va en rojo y gris.",
+  "fotos": [
+   "assets/fotos/jaropener-1.jpg"
+  ]
+ },
+ {
+  "id": "trashcan",
+  "nombre": "Tacho de basura para el auto",
+  "rubro": "Auto",
+  "frase": "Un lugar para los papelitos que no sea la puerta",
+  "texto": "Tachito con tapa que se abre apretando y se cierra sola. Se engancha en el bolsillo de la puerta o del respaldo. Viene con tres rollos de bolsas. Mide unos 15 cm de ancho y 14 de alto.",
+  "ojo": "Es chico: sirve para tickets, envoltorios y pañuelos, no para la bolsa de la hamburguesería. No es hermético: no le tires líquidos.",
+  "fotos": [
+   "assets/fotos/trashcan-1.jpg",
+   "assets/fotos/trashcan-2.jpg"
   ]
  }
 ];

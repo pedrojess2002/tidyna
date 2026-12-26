@@ -53,7 +53,7 @@
         <span><a href="cambios.html">Envíos y cambios</a> · <a href="cambios.html#arrepentimiento"><b>Botón de arrepentimiento</b></a> · <a href="mayoristas.html">Para locales</a></span></footer>`;
   }
   const entrega = () => (AR.zonaEntrega && AR.plazoEntrega
-    ? `Enviamos a ${AR.zonaEntrega}. Llega en ${AR.plazoEntrega}.`
+    ? `Viene del exterior: enviamos a ${AR.zonaEntrega} y tarda ${AR.plazoEntrega} en llegar.`
     : "Te confirmamos zona y plazo de entrega antes de que pagues.");
 
   
@@ -68,12 +68,12 @@
       <section class="hero"><div>
         <span class="kicker">Casa · Auto · Cocina · Mascotas</span>
         <h1>Cosas prácticas para la casa, el auto y la cocina.</h1>
-        <p>Somos una tienda chica. Elegís lo que te sirve, nos escribís por ${canal()} y te confirmamos precio, stock y envío antes de que pagues.</p>
+        <p>Somos una tienda chica. Elegís lo que te sirve y nos escribís por ${canal()} para comprarlo. ${AR.plazoEntrega ? `Los productos vienen del exterior y tardan ${AR.plazoEntrega} en llegar.` : "Te confirmamos el plazo de entrega antes de que pagues."}</p>
         <a class="btn" href="#productos">Ver los ${PRODUCTOS.length} productos</a></div>
         <div class="heroart">${tapa.map((p) => `<div>${foto(p)}</div>`).join("")}</div>
       </section>
       <section id="productos" class="grid">${cards}</section>
-      <section class="strip"><div><b>Cómo comprar</b><span>Nos escribís, confirmamos que hay stock y te pasamos cómo pagar.</span></div>
+      <section class="strip"><div><b>Cómo comprar</b><span>Nos escribís, te confirmamos el pedido y te pasamos cómo pagar.</span></div>
         <div><b>Mercado Pago o transferencia</b><span>Pagás recién cuando te confirmamos el pedido.</span></div>
         <div><b>${AR.cambiosDias || 10} días para arrepentirte</b><span>Si no es para vos, lo devolvés.</span></div></section>
       <section class="locales"><div><span class="kicker">¿Tenés un local?</span><h2>Combos para comercios, entregados en tu local.</h2>
@@ -94,10 +94,10 @@
         <div class="buy"><span class="kicker">${p.rubro}</span><h1>${p.nombre}</h1>
           <p>${p.texto}</p>
           <p class="precio-ar">${precio(p.id)}</p>
-          ${botones(`Hola ${CFG.brand}, quiero consultar por: ${p.nombre}. ¿Tienen stock y a qué precio?`)}
+          ${botones((AR.precios || {})[p.id] ? `Hola ${CFG.brand}, quiero comprar: ${p.nombre}.` : `Hola ${CFG.brand}, quiero consultar por: ${p.nombre}. ¿Lo consiguen y a qué precio?`, (AR.precios || {})[p.id] ? "Comprar" : "")}
           <p class="ship">${entrega()} Pagás con Mercado Pago o transferencia.</p>
           ${p.ojo ? `<div class="know"><h2>Tené en cuenta</h2><p>${p.ojo}</p></div>` : ""}
-          <p class="ship">Foto ilustrativa: el modelo puede variar. Antes de cobrarte te mandamos la foto del que hay en stock.</p></div>
+          <p class="ship">Foto ilustrativa: el modelo puede variar.</p></div>
       </section>
       ${p.fotos[1] ? `<figure class="scene"><img src="../${p.fotos[1]}" alt="${p.nombre}" loading="lazy"></figure>` : ""}
       <section class="more"><h2>También en ${CFG.brand}</h2><div>${otros}</div></section>`);
@@ -135,9 +135,9 @@
     return marco(`<section class="doc">
       <h1>Envíos y cambios</h1>
       <h2 id="envios">Envíos</h2>
-      <p>${AR.zonaEntrega && AR.plazoEntrega ? `Enviamos a ${AR.zonaEntrega}. El pedido llega en ${AR.plazoEntrega} desde que se acredita el pago.` : "La zona y el plazo de entrega te los confirmamos por mensaje antes de cobrarte, según el producto y dónde estés."} Te avisamos por mensaje cuando sale.</p>
+      <p>${AR.zonaEntrega && AR.plazoEntrega ? `Los productos vienen del exterior. Enviamos a ${AR.zonaEntrega} y el pedido tarda ${AR.plazoEntrega} desde que se acredita el pago.` : "La zona y el plazo de entrega te los confirmamos por mensaje antes de cobrarte, según el producto y dónde estés."} Te avisamos por mensaje cuando sale.</p>
       <h2 id="pagos">Pagos</h2>
-      <p>Mercado Pago (tarjeta, débito o dinero en cuenta) o transferencia. Te pasamos el link o el alias por mensaje después de confirmar el stock.</p>
+      <p>Mercado Pago (tarjeta, débito o dinero en cuenta) o transferencia. Te pasamos el link o el alias por mensaje después de confirmar el pedido.</p>
       <h2 id="cambios">Cambios y fallas</h2>
       <p>Si el producto llega roto o no es lo que pediste, mandanos una foto y te lo cambiamos o te devolvemos la plata.</p>
       <h2 id="arrepentimiento">Botón de arrepentimiento</h2>

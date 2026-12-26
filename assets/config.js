@@ -56,6 +56,63 @@ window.TIDORA_CONFIG = {
   },
   "savebook": {
    "a": "https://whop.com/checkout/plan_9A93WHdmMu1wY"
+  },
+  "regholder": {
+   "a": "https://whop.com/checkout/plan_r9HJoRtK9ikGz"
+  },
+  "tape": {
+   "a": "https://whop.com/checkout/plan_L39AdAPJyY8qw"
+  },
+  "worklight": {
+   "a": "https://whop.com/checkout/plan_iyJ8hAeZiwtcJ"
+  },
+  "fusekit": {
+   "a": "https://whop.com/checkout/plan_k3CaHkIChaPZz"
+  },
+  "fmtx": {
+   "a": "https://whop.com/checkout/plan_Es1GrdxXjk7tU"
+  },
+  "toiletbolts": {
+   "a": "https://whop.com/checkout/plan_TNtOpIa1VyqTX"
+  },
+  "footlight": {
+   "a": "https://whop.com/checkout/plan_Y0llHzpt8uzLb"
+  },
+  "squeegee": {
+   "a": "https://whop.com/checkout/plan_dMt0IXqNyGEMr"
+  },
+  "screwset": {
+   "a": "https://whop.com/checkout/plan_8KqhCjCbAvrOZ"
+  },
+  "pickup": {
+   "a": "https://whop.com/checkout/plan_1VCw8KAKMJjmO"
+  },
+  "cathide": {
+   "a": "https://whop.com/checkout/plan_456tsAJUGjPkV"
+  },
+  "bitset": {
+   "a": "https://whop.com/checkout/plan_1VR9Zs6yX2cMA"
+  },
+  "umbrella": {
+   "a": "https://whop.com/checkout/plan_80T5hdPmW2dDW"
+  },
+  "stylus": {
+   "a": "https://whop.com/checkout/plan_RwyuqgyxrpNVP"
+  },
+  "keylight": {
+   "a": "https://whop.com/checkout/plan_DD5CNGUTlsFPW"
+  },
+  "earphones": {
+   "a": "https://whop.com/checkout/plan_br1tUAZDnVuS1"
+  },
+  "utensils": {
+   "a": "https://whop.com/checkout/plan_HhjybydAanP6y"
+  },
+  "jaropener": {
+   "a": "https://whop.com/checkout/plan_rRgSU8I4O1Qek"
+  },
+  "trashcan": {
+   "a": "https://whop.com/checkout/plan_d8d8Wbz2I33ci"
   }
  },
  "photos": {
@@ -117,32 +174,118 @@ window.TIDORA_CONFIG = {
   "savebook": [
    "assets/fotos/savebook-1.jpg",
    "assets/fotos/savebook-2.jpg"
+  ],
+  "regholder": [
+   "assets/fotos/regholder-1.jpg",
+   "assets/fotos/regholder-2.jpg"
+  ],
+  "tape": [
+   "assets/fotos/tape-1.jpg",
+   "assets/fotos/tape-2.jpg"
+  ],
+  "worklight": [
+   "assets/fotos/worklight-1.jpg"
+  ],
+  "fusekit": [
+   "assets/fotos/fusekit-1.jpg",
+   "assets/fotos/fusekit-2.jpg"
+  ],
+  "fmtx": [
+   "assets/fotos/fmtx-1.jpg",
+   "assets/fotos/fmtx-2.jpg"
+  ],
+  "toiletbolts": [
+   "assets/fotos/toiletbolts-1.jpg",
+   "assets/fotos/toiletbolts-2.jpg"
+  ],
+  "footlight": [
+   "assets/fotos/footlight-1.jpg"
+  ],
+  "squeegee": [
+   "assets/fotos/squeegee-1.jpg",
+   "assets/fotos/squeegee-2.jpg"
+  ],
+  "screwset": [
+   "assets/fotos/screwset-1.jpg",
+   "assets/fotos/screwset-2.jpg"
+  ],
+  "pickup": [
+   "assets/fotos/pickup-1.jpg",
+   "assets/fotos/pickup-2.jpg"
+  ],
+  "cathide": [
+   "assets/fotos/cathide-1.jpg",
+   "assets/fotos/cathide-2.jpg"
+  ],
+  "bitset": [
+   "assets/fotos/bitset-1.jpg",
+   "assets/fotos/bitset-2.jpg"
+  ],
+  "umbrella": [
+   "assets/fotos/umbrella-1.jpg"
+  ],
+  "stylus": [
+   "assets/fotos/stylus-1.jpg"
+  ],
+  "keylight": [
+   "assets/fotos/keylight-1.jpg"
+  ],
+  "earphones": [
+   "assets/fotos/earphones-1.jpg"
+  ],
+  "utensils": [
+   "assets/fotos/utensils-1.jpg",
+   "assets/fotos/utensils-2.jpg"
+  ],
+  "jaropener": [
+   "assets/fotos/jaropener-1.jpg"
+  ],
+  "trashcan": [
+   "assets/fotos/trashcan-1.jpg",
+   "assets/fotos/trashcan-2.jpg"
   ]
  },
  "ar": {
   "whatsapp": "",
   "instagram": "tidyna.ar",
   "correo": "",
-  "zonaEntrega": "",
-  "plazoEntrega": "",
+  "zonaEntrega": "todo el país",
+  "plazoEntrega": "4 a 6 semanas",
   "cambiosDias": 10,
   "precios": {
-   "lint": 0,
-   "shoe": 0,
-   "mount": 0,
-   "windshield": 0,
-   "herb": 0,
-   "gap": 0,
-   "seal": 0,
-   "scrub": 0,
-   "catball": 0,
+   "lint": 29990,
+   "shoe": 44990,
+   "mount": 22990,
+   "windshield": 21990,
+   "herb": 33990,
+   "gap": 12990,
+   "seal": 20990,
+   "scrub": 60990,
+   "catball": 21990,
    "board": 0,
-   "visor": 0,
+   "visor": 58990,
    "socket": 0,
-   "wave": 0,
-   "ledbar": 0,
-   "mic": 0,
-   "savebook": 0
+   "wave": 42990,
+   "ledbar": 26990,
+   "mic": 31990,
+   "savebook": 0,
+   "regholder": 33990,
+   "tape": 39990,
+   "worklight": 20990,
+   "fusekit": 40990,
+   "fmtx": 26990,
+   "toiletbolts": 26990,
+   "squeegee": 36990,
+   "screwset": 22990,
+   "pickup": 20990,
+   "cathide": 78990,
+   "bitset": 18990,
+   "umbrella": 70990,
+   "keylight": 21990,
+   "earphones": 13990,
+   "utensils": 36990,
+   "jaropener": 20990,
+   "trashcan": 37990
   },
   "combos": {
    "zapatilleria": {
