@@ -3,7 +3,8 @@
   const PRODUCTOS = window.TIDYNA_AR || [];
   const $ = (s) => document.querySelector(s);
   const pesos = (n) => "$" + Math.round(n).toLocaleString("es-AR");
-  const precio = (id) => ((AR.precios || {})[id] ? pesos(AR.precios[id]) : "Consultar precio");
+  const seVende = (id) => !!(AR.precios || {})[id];
+  const precio = (id) => (seVende(id) ? pesos(AR.precios[id]) : "No se vende en Argentina");
   const foto = (p, i) => `<img class="ph" src="../${p.fotos[i || 0]}" alt="${p.nombre}" loading="lazy">`;
   const porId = (id) => PRODUCTOS.find((p) => p.id === id);
 
@@ -58,12 +59,12 @@
 
   
   function inicio() {
-    const cards = PRODUCTOS.map((p) => `
+    const cards = PRODUCTOS.filter((p) => seVende(p.id)).concat(PRODUCTOS.filter((p) => !seVende(p.id))).map((p) => `
       <a class="card" href="producto.html?id=${p.id}">
         <div class="tile">${foto(p)}</div>
         <div class="meta"><span class="kicker">${p.rubro}</span><h3>${p.nombre}</h3>
           <p>${p.frase}</p><span class="price">${precio(p.id)}</span></div></a>`).join("");
-    const tapa = ["board", "catball", "shoe"].map(porId).filter(Boolean);
+    const tapa = ["lint", "catball", "shoe"].map(porId).filter(Boolean);
     return marco(`
       <section class="hero"><div>
         <span class="kicker">Casa · Auto · Cocina · Mascotas</span>
@@ -94,8 +95,8 @@
         <div class="buy"><span class="kicker">${p.rubro}</span><h1>${p.nombre}</h1>
           <p>${p.texto}</p>
           <p class="precio-ar">${precio(p.id)}</p>
-          ${botones((AR.precios || {})[p.id] ? `Hola ${CFG.brand}, quiero comprar: ${p.nombre}.` : `Hola ${CFG.brand}, quiero consultar por: ${p.nombre}. ¿Lo consiguen y a qué precio?`, (AR.precios || {})[p.id] ? "Comprar" : "")}
-          <p class="ship">${entrega()} Pagás con Mercado Pago o transferencia.</p>
+          ${seVende(p.id) ? botones(`Hola ${CFG.brand}, quiero comprar: ${p.nombre}.`, "Comprar") + `
+          <p class="ship">${entrega()} Pagás con Mercado Pago o transferencia.</p>` : `<p class="buymsg">Por ahora no lo vendemos en Argentina.</p>`}
           ${p.ojo ? `<div class="know"><h2>Tené en cuenta</h2><p>${p.ojo}</p></div>` : ""}
           <p class="ship">Foto ilustrativa: el modelo puede variar.</p></div>
       </section>
