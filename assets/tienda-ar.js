@@ -136,7 +136,7 @@
     return marco(`<section class="doc">
       <h1>Envíos y cambios</h1>
       <h2 id="envios">Envíos</h2>
-      <p>${AR.zonaEntrega && AR.plazoEntrega ? `Enviamos a ${AR.zonaEntrega}. Una parte de los productos sale de Buenos Aires: llega en 3 a 5 días hábiles a CABA y GBA y en 3 a 12 días al resto del país, y el envío cuesta $9.990 por pedido. El resto viene del exterior y tarda ${AR.plazoEntrega} desde que se acredita el pago. En cada producto dice cuál es su caso.` : "La zona y el plazo de entrega te los confirmamos por mensaje antes de cobrarte, según el producto y dónde estés."} Te avisamos por mensaje cuando sale.</p>
+      <p>${AR.zonaEntrega && AR.plazoEntrega ? `Enviamos a ${AR.zonaEntrega}. Una parte de los productos sale de Buenos Aires: llega en 3 a 5 días hábiles a CABA y GBA y en 3 a 12 días al resto del país, y el envío cuesta $9.990 por pedido (gratis si el pedido llega a $50.000 en productos que salen de Buenos Aires). El resto viene del exterior y tarda ${AR.plazoEntrega} desde que se acredita el pago. En cada producto dice cuál es su caso.` : "La zona y el plazo de entrega te los confirmamos por mensaje antes de cobrarte, según el producto y dónde estés."} Te avisamos por mensaje cuando sale.</p>
       <h2 id="pagos">Pagos</h2>
       <p>Mercado Pago (tarjeta, débito o dinero en cuenta) o transferencia. Te pasamos el link o el alias por mensaje después de confirmar el pedido.</p>
       <h2 id="cambios">Cambios y fallas</h2>
