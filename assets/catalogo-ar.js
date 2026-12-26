@@ -382,5 +382,346 @@ window.TIDYNA_AR = [
    "assets/fotos/trashcan-1.jpg",
    "assets/fotos/trashcan-2.jpg"
   ]
+ },
+ {
+  "id": "ud95",
+  "nombre": "Bombitas de agua reutilizables x4",
+  "rubro": "Aire libre",
+  "frase": "Para jugar con agua en el patio o en la pileta",
+  "texto": "Cuatro bombitas de agua que se vuelven a usar: cada una es una cápsula de dos mitades que cierra con imán. Vienen una azul, una naranja, una verde y una rosa, con una bolsita de red negra con cordón para guardarlas y llevarlas. Son para jugar al aire libre y en la pileta.",
+  "ojo": "Se vende el set completo: las cuatro cápsulas, una de cada color, y la bolsita. No hay otros colores para elegir.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud95-1.jpg",
+   "assets/fotos/ud95-2.jpg",
+   "assets/fotos/ud95-3.jpg"
+  ]
+ },
+ {
+  "id": "ud209",
+  "nombre": "Espejo redondo con luz LED",
+  "rubro": "Hogar",
+  "frase": "Espejo de mesa con luz, para maquillarte",
+  "texto": "Espejo de mesa plegable, de plástico blanco, con luz LED de tres tonos en las dos caras. Un lado es normal y el otro tiene aumento 10x. Se estira hasta unos 33 cm de alto, se pliega plano para guardarlo y la base sirve de bandeja para el maquillaje. Anda con 4 pilas AA o enchufado por USB con el cable que trae.",
+  "ojo": "Las pilas no vienen. Trae el cable USB, pero no el cargador de pared.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud209-1.jpg"
+  ]
+ },
+ {
+  "id": "ud333",
+  "nombre": "Linterna de bolsillo multifunción",
+  "rubro": "Aire libre",
+  "frase": "Linterna chiquita para el llavero o la mochila",
+  "texto": "Mini linterna LED de plástico negro, de unos 4 cm, con un gancho tipo mosquetón para colgarla. Tiene tres modos de luz y un destapador de botellas en el cuerpo. Es recargable por USB tipo C y, según la ficha, alumbra hasta 10 metros.",
+  "ojo": "La carga dura hasta 3 horas de uso. Resiste el polvo, pero la ficha no dice nada del agua: mejor no mojarla.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud333-1.jpg"
+  ]
+ },
+ {
+  "id": "ud445",
+  "nombre": "Parasol para auto tipo paraguas",
+  "rubro": "Auto",
+  "frase": "Se abre como un paraguas y tapa el parabrisas",
+  "texto": "Parasol plegable para el parabrisas de autos y camionetas. Se abre como un paraguas del lado de adentro y queda apoyado contra el vidrio. Abierto mide 140 cm de ancho abajo, 115 cm arriba y 75 cm de alto. Tiene mango de plástico negro y viene con una funda negra símil cuero con tira para cerrarla.",
+  "ojo": "Medí tu parabrisas antes de comprar: abierto ocupa 140 x 75 cm.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud445-1.jpg",
+   "assets/fotos/ud445-4.jpg",
+   "assets/fotos/ud445-3.jpg"
+  ]
+ },
+ {
+  "id": "ud531",
+  "nombre": "Mini procesadora de alimentos",
+  "rubro": "Cocina",
+  "frase": "Pica, procesa y bate; se carga por USB",
+  "texto": "Procesadora chica a batería, de 45 W y una sola velocidad, para picar, procesar y batir. Trae la cuchilla de acero inoxidable, un batidor para crema y claras, y el cable USB a tipo C para cargarla. Funciona de a tandas: a los 30 segundos se apaga sola y conviene dejarla descansar unos minutos entre uso y uso.",
+  "ojo": "No es para cosas duras: café en grano, porotos de soja, arroz, hielo ni congelados. La base no se lava con agua.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud531-1.jpg",
+   "assets/fotos/ud531-2.jpg"
+  ]
+ },
+ {
+  "id": "ud871",
+  "nombre": "Soporte de celu con ventosa y aro magnético",
+  "rubro": "Auto",
+  "frase": "Ventosa y aro magnético, para el auto o el escritorio",
+  "texto": "Soporte para el celu marca Mixor. Tiene una ventosa baja que se pega sobre superficies lisas, en el auto o en el escritorio, y un aro magnético en un brazo plegable donde queda agarrado el teléfono. El anillo de la ventosa trae marcado TIGHT y OPEN.",
+  "ojo": "Necesita una superficie lisa para la ventosa. La ficha dice que va con la mayoría de los celulares, pero no aclara si trae un aro metálico para los que no son magnéticos.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud871-1.jpg",
+   "assets/fotos/ud871-5.jpg",
+   "assets/fotos/ud871-4.jpg",
+   "assets/fotos/ud871-2.jpg"
+  ]
+ },
+ {
+  "id": "ud1104",
+  "nombre": "Micrófono corbatero inalámbrico USB-C",
+  "rubro": "Celular",
+  "frase": "Micrófono de solapa para grabar con el celu",
+  "texto": "Micrófono corbatero inalámbrico Exxtra Tech, negro. Son dos piezas: el micrófono, que se engancha en la ropa, y el receptor, que va enchufado al puerto USB-C del celular, la compu o la cámara. Se conectan solos, sin emparejar, y según la caja alcanza hasta 20 metros. Funciona a batería y tiene luz de encendido.",
+  "ojo": "Viene un solo micrófono. No es Bluetooth: el aparato donde grabás tiene que tener puerto USB-C.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1104-1.jpg",
+   "assets/fotos/ud1104-3.jpg"
+  ]
+ },
+ {
+  "id": "ud1251",
+  "nombre": "Auriculares USB-C con cable, blancos",
+  "rubro": "Celular",
+  "frase": "Auriculares con cable para celus con USB-C",
+  "texto": "Auriculares blancos con cable y ficha USB tipo C. Se enchufan directo al celular o la tablet con puerto USB-C (Android y iPhone 15 en adelante), para escuchar música o hablar por teléfono. En el cable tienen los botones de volumen y un botón central. Viene un par.",
+  "ojo": "Solo sirven en aparatos con puerto USB-C. La ficha no detalla qué más trae la caja.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1251-1.jpg",
+   "assets/fotos/ud1251-3.jpg",
+   "assets/fotos/ud1251-4.jpg"
+  ]
+ },
+ {
+  "id": "ud1310",
+  "nombre": "Mopa plana con balde escurridor",
+  "rubro": "Hogar",
+  "frase": "Mopa plana con balde para enjuagar y escurrir",
+  "texto": "Mopa plana Oryx con mango de acero que gira 360°. El balde tiene dos compartimentos: en uno enjuagás el paño y en el otro lo escurrís. Viene con cuatro paños de microfibra lavables.",
+  "ojo": "Viene en color beige, como en las fotos.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1310-1.jpg",
+   "assets/fotos/ud1310-4.jpg",
+   "assets/fotos/ud1310-3.jpg"
+  ]
+ },
+ {
+  "id": "ud1314",
+  "nombre": "Encendedor eléctrico de cocina",
+  "rubro": "Cocina",
+  "frase": "Para prender las hornallas, con cuello flexible",
+  "texto": "Encendedor eléctrico de cocina, de cuerpo largo, con cuello flexible y punta metálica para llegar a la hornalla. Se maneja con un control deslizante en el cuerpo y en la otra punta tiene un aro para colgarlo. Viene uno.",
+  "ojo": "El color es surtido: no se puede elegir cuál te llega.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1314-1.jpg",
+   "assets/fotos/ud1314-2.jpg",
+   "assets/fotos/ud1314-4.jpg"
+  ]
+ },
+ {
+  "id": "ud1316",
+  "nombre": "Molinillo de café eléctrico",
+  "rubro": "Cocina",
+  "frase": "Muele café en grano y especias secas",
+  "texto": "Molinillo eléctrico Nima NM-8300, de cuerpo metálico y tapa transparente. Muele café en grano y otros secos, como pimienta en grano, maní o almendras. Cargás el cuenco hasta dos tercios, cerrás bien la tapa, lo enchufás y apretás el botón del frente. Va a 220 V.",
+  "ojo": "No lo hagas andar vacío ni más de 60 segundos seguidos. Se limpia desenchufado y con un paño seco: no se sumerge. Los granos de las fotos no vienen.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1316-1.jpg",
+   "assets/fotos/ud1316-4.jpg",
+   "assets/fotos/ud1316-2.jpg"
+  ]
+ },
+ {
+  "id": "ud1451",
+  "nombre": "Soporte de celu para el espejo retrovisor",
+  "rubro": "Auto",
+  "frase": "Sostiene el celu abajo del espejo retrovisor",
+  "texto": "Soporte para el celu que se agarra con una pinza al espejo retrovisor del auto; el teléfono va en otra pinza, abajo. Según la caja gira 360° y se le puede ajustar el ángulo. Viene el soporte solo.",
+  "ojo": "La caja dice que es para celulares y navegadores de menos de 5 pulgadas: medí el tuyo antes de comprar. El espejo y el celular de las fotos no vienen.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1451-1.jpg",
+   "assets/fotos/ud1451-3.jpg",
+   "assets/fotos/ud1451-2.jpg"
+  ]
+ },
+ {
+  "id": "ud1551",
+  "nombre": "Masajeador de cabeza eléctrico",
+  "rubro": "Hogar",
+  "frase": "Ocho brazos que vibran sobre el cuero cabelludo",
+  "texto": "Masajeador eléctrico Oryx de ocho brazos con puntas redondeadas, que se apoya sobre la cabeza y vibra. Lo prendés dejando apretado el botón de arriba dos segundos y con toques cortos pasás por los cinco modos de vibración; a los quince minutos se apaga solo. Se carga por USB-C y trae el cable y el manual. Mide 15 x 15 x 14 cm.",
+  "ojo": "Viene en color negro, como en las fotos. No lo mojes ni lo sumerjas. No es un aparato médico ni reemplaza un tratamiento. No se usa sobre lesiones ni después de una cirugía en la cabeza, y si te molesta, dejá de usarlo.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1551-1.jpg",
+   "assets/fotos/ud1551-3.jpg"
+  ]
+ },
+ {
+  "id": "ud1668",
+  "nombre": "Paraguas mini plegable con funda",
+  "rubro": "Aire libre",
+  "frase": "Paraguas negro que entra en el bolso o la mochila",
+  "texto": "Paraguas mini plegable, negro, con correa de mano y funda del mismo color. Plegado es compacto y entra en el bolso o la mochila. Para abrirlo le sacás la funda, soltás la tira de cierre y lo abrís con lugar alrededor, sin forzar las varillas.",
+  "ojo": "Después de usarlo dejalo secar abierto y guardalo en la funda recién cuando esté seco. La tela tiene impresa una leyenda sobre el sol, pero no trae un factor de protección certificado.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1668-1.jpg",
+   "assets/fotos/ud1668-3.jpg",
+   "assets/fotos/ud1668-4.jpg"
+  ]
+ },
+ {
+  "id": "ud1670",
+  "nombre": "Espejo autoadhesivo flexible, 30 x 40 cm",
+  "rubro": "Hogar",
+  "frase": "Espejo blando que se pega a la pared o al placard",
+  "texto": "Espejo rectangular flexible, de bordes redondeados, del tipo blando que no es frágil. Atrás trae tiras adhesivas. Primero lo presentás para ver dónde va, limpiás y secás la superficie, sacás las protecciones del adhesivo y lo apretás suave donde pega. Viene un espejo de 30 x 40 cm.",
+  "ojo": "Pega sobre superficies lisas, limpias y secas, y cuánto agarra depende del material y del estado de la pared. Limpialo con un paño suave, sin doblarlo ni rayarlo.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1670-1.jpg",
+   "assets/fotos/ud1670-3.jpg",
+   "assets/fotos/ud1670-4.jpg"
+  ]
+ },
+ {
+  "id": "ud1671",
+  "nombre": "Luz nocturna con sensor de movimiento",
+  "rubro": "Hogar",
+  "frase": "Se prende sola cuando pasás de noche",
+  "texto": "Luz redonda y blanca con sensor, para el pasillo, el placard, la escalera o la mesa de luz. En AUTO se prende sola cuando está oscuro y detecta a alguien a menos de 3 metros, y se apaga a los 20 segundos de que te alejás. Tiene luz cálida o fría. Se sostiene con imán sobre hierro o con la chapita adhesiva que trae, y se recarga por USB.",
+  "ojo": "Si hay luz en el ambiente no se prende. Cuando alumbra poco es que hay que recargarla; la luz roja se apaga cuando terminó de cargar.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1671-1.jpg",
+   "assets/fotos/ud1671-4.jpg"
+  ]
+ },
+ {
+  "id": "ud1676",
+  "nombre": "Cepillo de cocina con dispenser de detergente",
+  "rubro": "Cocina",
+  "frase": "Apretás arriba y sale el detergente",
+  "texto": "Cepillo para lavar ollas, sartenes y vajilla con depósito para el detergente. Abrís la tapa, lo cargás con detergente líquido y, mientras fregás, apretás la parte de arriba para que salga. Trae una base donde lo dejás escurrir después de enjuagarlo. Es transparente y negro.",
+  "ojo": "En superficies delicadas probalo antes en una parte que no se vea. El cabezal se puede cambiar, pero el repuesto no viene.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1676-1.jpg",
+   "assets/fotos/ud1676-3.jpg",
+   "assets/fotos/ud1676-4.jpg"
+  ]
+ },
+ {
+  "id": "ud1678",
+  "nombre": "Lámpara LED táctil para botella",
+  "rubro": "Hogar",
+  "frase": "Luz recargable que se pone en el pico de una botella",
+  "texto": "Lámpara LED negra, con forma de pantalla, que se calza en el pico de una botella. Tocás arriba para prenderla o apagarla y dejás el dedo apoyado para cambiar la intensidad (100 %, 50 % o 25 %). Da luz cálida de 3000 K o fría de 6000 K. Es recargable y trae el cable USB a micro-USB.",
+  "ojo": "La botella no viene. No es sumergible y el puerto de carga no se tiene que mojar.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1678-1.jpg",
+   "assets/fotos/ud1678-2.jpg",
+   "assets/fotos/ud1678-3.jpg"
+  ]
+ },
+ {
+  "id": "ud1681",
+  "nombre": "Pelotita recargable para gatos",
+  "rubro": "Mascotas",
+  "frase": "Rueda sola para que el gato la persiga",
+  "texto": "Pelotita para gatos que se mueve sola. Se prende y se apaga con un toque en el botón de arriba, y a los 10 minutos se apaga sola. Se carga por USB-C: la luz azul que parpadea avisa que está cargando, la verde fija que ya terminó y la roja que parpadea que queda poca batería. Cargala antes del primer uso.",
+  "ojo": "Viene en color rosa, como en las fotos. Usala con el gato a la vista, lejos del agua, y sacásela si se rompe o se daña.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1681-1.jpg",
+   "assets/fotos/ud1681-4.jpg"
+  ]
+ },
+ {
+  "id": "ud1733",
+  "nombre": "Dispenser eléctrico para bidón de agua",
+  "rubro": "Cocina",
+  "frase": "Servís agua del bidón apretando un botón",
+  "texto": "Dispenser eléctrico que se apoya en la boca del bidón de 20 litros. Apretás el botón de arriba y el agua sale por el pico curvo de metal, sin levantar ni inclinar el bidón. Trae el pico, la manguera transparente que va adentro del bidón y el cable USB a micro USB. Es recargable, así que no hace falta un enchufe cerca.",
+  "ojo": "Viene en color negro, como en las fotos. No trae el bidón ni el adaptador de pared. Mirá antes la boca de tu bidón, porque no calza en todos.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1733-1.jpg",
+   "assets/fotos/ud1733-2.jpg",
+   "assets/fotos/ud1733-4.jpg"
+  ]
+ },
+ {
+  "id": "ud1774",
+  "nombre": "Tabla de bambú para picar",
+  "rubro": "Cocina",
+  "frase": "Tabla de bambú con canaleta, 22 x 32 cm",
+  "texto": "Tabla para picar de bambú, de 22 x 32 cm. De un lado tiene una canaleta que rodea la zona de corte y del otro es lisa. En una esquina trae un agujero para colgarla.",
+  "ojo": "Es una tabla finita, de alrededor de 1 cm de espesor.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1774-1.jpg",
+   "assets/fotos/ud1774-2.jpg",
+   "assets/fotos/ud1774-3.jpg"
+  ]
+ },
+ {
+  "id": "ud1874",
+  "nombre": "Inflador portátil para el auto",
+  "rubro": "Auto",
+  "frase": "Compresor de 12 V que se enchufa al encendedor",
+  "texto": "Compresor de aire portátil que se enchufa a la toma de 12 V (el encendedor) del auto. Tiene manómetro de aguja en PSI, kg/cm² y kPa, y una manguera con pico metálico a palanca que se traba en la válvula. Según la caja infla ruedas de auto, moto y bici, pelotas y almohadones inflables, y llega hasta 150 PSI. Es compacto y entra en el baúl.",
+  "ojo": "Funciona solo enchufado a la toma de 12 V del auto y consume hasta 10 A. La ficha no menciona picos adaptadores para pelotas o inflables.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud1874-1.jpg",
+   "assets/fotos/ud1874-3.jpg",
+   "assets/fotos/ud1874-4.jpg"
+  ]
+ },
+ {
+  "id": "ud2042",
+  "nombre": "Cepillo eléctrico de limpieza 5 en 1",
+  "rubro": "Hogar",
+  "frase": "El cabezal gira solo: azulejos, bacha y bañera",
+  "texto": "Cepillo eléctrico de mano, blanco, con mango en L. El cabezal gira solo y vos lo apoyás sobre los azulejos, la bacha, el lavatorio, la bañera o la grifería. Trae tres cabezales que se cambian: uno de cerdas, una esponja y una borla de microfibra. Se carga por USB con el cable que viene.",
+  "ojo": "Se llama 5 en 1, pero en la caja vienen tres cabezales. Cargalo completo antes del primer uso; trae el cable USB, no el cargador de pared.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud2042-1.jpg",
+   "assets/fotos/ud2042-3.jpg",
+   "assets/fotos/ud2042-2.jpg"
+  ]
+ },
+ {
+  "id": "ud2173",
+  "nombre": "Lámpara LED imantada recargable",
+  "rubro": "Hogar",
+  "frase": "Luz de 30 cm para abajo de la alacena o el placard",
+  "texto": "Lámpara LED blanca de 30 cm, recargable por USB. Pegás uno de los discos metálicos adhesivos donde la quieras y la lámpara queda agarrada con imán, así la ponés y la sacás cuando quieras. Con un toque se prende y cambia entre tres tonos de luz; dejando apretado regulás el brillo. Trae el cable USB y dos discos.",
+  "ojo": "Se prende y se apaga a mano, tocándola. Trae el cable USB, no el cargador de pared.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud2173-1.jpg",
+   "assets/fotos/ud2173-3.jpg"
+  ]
+ },
+ {
+  "id": "ud2214",
+  "nombre": "Set de destornilladores de 28 piezas",
+  "rubro": "Hogar",
+  "frase": "Un mango con puntas y tubos que se cambian",
+  "texto": "Juego de 28 piezas en un estuche con tapa transparente. No son 28 destornilladores: es un mango naranja al que le cambiás la punta. Trae 10 tubos hexagonales de 4 a 13 mm con su adaptador, 4 puntas hexagonales (H3 a H6), 4 Torx (T20 a T40), 3 Phillips y 4 planas. Cada medida está marcada en el estuche.",
+  "ojo": "En las 28 piezas se cuentan el mango, el adaptador y el estuche: entre puntas y tubos son 25.",
+  "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido.",
+  "fotos": [
+   "assets/fotos/ud2214-1.jpg",
+   "assets/fotos/ud2214-4.jpg",
+   "assets/fotos/ud2214-3.jpg"
+  ]
  }
 ];

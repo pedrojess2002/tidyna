@@ -53,7 +53,7 @@
       <footer class="foot"><span>© ${new Date().getFullYear()} ${CFG.brand} · Argentina</span>
         <span><a href="cambios.html">Envíos y cambios</a> · <a href="cambios.html#arrepentimiento"><b>Botón de arrepentimiento</b></a> · <a href="mayoristas.html">Para locales</a></span></footer>`;
   }
-  const entrega = () => (AR.zonaEntrega && AR.plazoEntrega
+  const entrega = (p) => (p && p.entrega ? p.entrega : AR.zonaEntrega && AR.plazoEntrega
     ? `Viene del exterior: enviamos a ${AR.zonaEntrega} y tarda ${AR.plazoEntrega} en llegar.`
     : "Te confirmamos zona y plazo de entrega antes de que pagues.");
 
@@ -69,7 +69,7 @@
       <section class="hero"><div>
         <span class="kicker">Casa · Auto · Cocina · Mascotas</span>
         <h1>Cosas prácticas para la casa, el auto y la cocina.</h1>
-        <p>Somos una tienda chica. Elegís lo que te sirve y nos escribís por ${canal()} para comprarlo. ${AR.plazoEntrega ? `Los productos vienen del exterior y tardan ${AR.plazoEntrega} en llegar.` : "Te confirmamos el plazo de entrega antes de que pagues."}</p>
+        <p>Somos una tienda chica. Elegís lo que te sirve y nos escribís por ${canal()} para comprarlo. ${AR.plazoEntrega ? `Una parte sale de Buenos Aires y llega en días; el resto viene del exterior y tarda ${AR.plazoEntrega}. En cada producto dice cuánto tarda.` : "Te confirmamos el plazo de entrega antes de que pagues."}</p>
         <a class="btn" href="#productos">Ver los ${PRODUCTOS.length} productos</a></div>
         <div class="heroart">${tapa.map((p) => `<div>${foto(p)}</div>`).join("")}</div>
       </section>
@@ -96,7 +96,7 @@
           <p>${p.texto}</p>
           <p class="precio-ar">${precio(p.id)}</p>
           ${seVende(p.id) ? botones(`Hola ${CFG.brand}, quiero comprar: ${p.nombre}.`, "Comprar") + `
-          <p class="ship">${entrega()} Pagás con Mercado Pago o transferencia.</p>` : `<p class="buymsg">Por ahora no lo vendemos en Argentina.</p>`}
+          <p class="ship">${entrega(p)} Pagás con Mercado Pago o transferencia.</p>` : `<p class="buymsg">Por ahora no lo vendemos en Argentina.</p>`}
           ${p.ojo ? `<div class="know"><h2>Tené en cuenta</h2><p>${p.ojo}</p></div>` : ""}
           <p class="ship">Foto ilustrativa: el modelo puede variar.</p></div>
       </section>
@@ -136,7 +136,7 @@
     return marco(`<section class="doc">
       <h1>Envíos y cambios</h1>
       <h2 id="envios">Envíos</h2>
-      <p>${AR.zonaEntrega && AR.plazoEntrega ? `Los productos vienen del exterior. Enviamos a ${AR.zonaEntrega} y el pedido tarda ${AR.plazoEntrega} desde que se acredita el pago.` : "La zona y el plazo de entrega te los confirmamos por mensaje antes de cobrarte, según el producto y dónde estés."} Te avisamos por mensaje cuando sale.</p>
+      <p>${AR.zonaEntrega && AR.plazoEntrega ? `Enviamos a ${AR.zonaEntrega}. Una parte de los productos sale de Buenos Aires: llega en 3 a 5 días hábiles a CABA y GBA y en 3 a 12 días al resto del país, y el envío cuesta $9.990 por pedido. El resto viene del exterior y tarda ${AR.plazoEntrega} desde que se acredita el pago. En cada producto dice cuál es su caso.` : "La zona y el plazo de entrega te los confirmamos por mensaje antes de cobrarte, según el producto y dónde estés."} Te avisamos por mensaje cuando sale.</p>
       <h2 id="pagos">Pagos</h2>
       <p>Mercado Pago (tarjeta, débito o dinero en cuenta) o transferencia. Te pasamos el link o el alias por mensaje después de confirmar el pedido.</p>
       <h2 id="cambios">Cambios y fallas</h2>
