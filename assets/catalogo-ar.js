@@ -678,9 +678,9 @@ window.TIDYNA_AR = [
   "ojo": "Funciona solo enchufado a la toma de 12 V del auto y consume hasta 10 A. La ficha no menciona picos adaptadores para pelotas o inflables.",
   "entrega": "Sale de Buenos Aires. Llega en 3 a 5 días hábiles a CABA y GBA, y en 3 a 12 días al resto del país por Correo Argentino. El envío cuesta $9.990 por pedido y es gratis si el pedido llega a $50.000 en productos que salen de Buenos Aires.",
   "fotos": [
-   "assets/fotos/ud1874-1.jpg",
    "assets/fotos/ud1874-3.jpg",
-   "assets/fotos/ud1874-4.jpg"
+   "assets/fotos/ud1874-5.jpg",
+   "assets/fotos/ud1874-1.jpg"
   ]
  },
  {
