@@ -100,6 +100,8 @@ summary { cursor:pointer; font-weight:600; } details p { color:var(--soft); marg
 .scene { margin:0 0 56px; }
 .scene img { display:block; width:100%; aspect-ratio:2/1; object-fit:cover; border-radius:26px; }
 .scene figcaption { margin-top:8px; font-size:13px; color:var(--soft); }
+.scenes { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; margin:0 0 56px; }
+.scenes img { display:block; width:100%; aspect-ratio:1/1; object-fit:contain; background:#fff; border-radius:26px; }
 
 
 img.ph { aspect-ratio:1; object-fit:cover; }

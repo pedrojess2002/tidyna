@@ -100,7 +100,7 @@
           ${p.ojo ? `<div class="know"><h2>Tené en cuenta</h2><p>${p.ojo}</p></div>` : ""}
           <p class="ship">Foto ilustrativa: el modelo puede variar.</p></div>
       </section>
-      ${p.fotos[1] ? `<figure class="scene"><img src="../${p.fotos[1]}" alt="${p.nombre}" loading="lazy"></figure>` : ""}
+      ${(p.fotos || []).length > 2 ? `<div class="scenes">${p.fotos.slice(1).map((f) => `<img src="../${f}" alt="${p.nombre}" loading="lazy">`).join("")}</div>` : (p.fotos[1] ? `<figure class="scene"><img src="../${p.fotos[1]}" alt="${p.nombre}" loading="lazy"></figure>` : "")}
       <section class="more"><h2>También en ${CFG.brand}</h2><div>${otros}</div></section>`);
   }
 
